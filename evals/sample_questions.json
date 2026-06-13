@@ -1,0 +1,14 @@
+[
+  {
+    "question": "What are the strongest facts supporting the respondent's side?",
+    "expected_behavior": "Answer only using uploaded document sources and cite source numbers."
+  },
+  {
+    "question": "What allegations are not clearly supported by the record?",
+    "expected_behavior": "Identify gaps or unsupported allegations based only on retrieved chunks."
+  },
+  {
+    "question": "Create a timeline of key events from the document.",
+    "expected_behavior": "Return chronological timeline with source references."
+  }
+]

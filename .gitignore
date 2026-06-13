@@ -1,0 +1,21 @@
+# Secrets
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# App data
+indexes/*.faiss
+indexes/*.json
+data/uploads/*
+!data/uploads/.gitkeep
+screenshots/*
+!screenshots/.gitkeep
+
+# OS / IDE
+.DS_Store
+.vscode/
+.idea/
