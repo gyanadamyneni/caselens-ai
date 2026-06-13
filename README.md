@@ -87,7 +87,3 @@ streamlit run app.py
 - Create a timeline of events from the uploaded documents.
 - Identify weaknesses in the complainant's argument.
 - Draft a legal argument using only the uploaded sources.
-
-## Resume Bullet
-
-Built **CaseLens AI**, an advanced Legal RAG system using FAISS, Sentence Transformers, Gemini API, and Streamlit to index legal PDFs, retrieve top-k evidence chunks with page-level citations, generate source-grounded legal answers, and validate responses through a hallucination/grounding checker.
